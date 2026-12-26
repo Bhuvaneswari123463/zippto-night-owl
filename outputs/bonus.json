@@ -1,0 +1,24 @@
+{
+  "novelty_change": {
+    "free_delivery": -0.010593421177362783,
+    "control": 0.0013276241507989665,
+    "difference": -0.01192104532816175,
+    "ci_low": -0.015926459522658167,
+    "ci_high": -0.007915631133665332,
+    "p_value": 5.468360171482322e-09
+  },
+  "forecast_method": "last-four-week mean",
+  "holdout_mae_mean": 79.0,
+  "holdout_mae_trend": 127.30952380952385,
+  "night_orders_week": {
+    "9": 3946,
+    "10": 3766,
+    "11": 3791,
+    "12": 3560,
+    "13": 3538,
+    "14": 3637,
+    "15": 3567,
+    "16": 3538
+  },
+  "forecast_caution": "8 launch weeks only; two-week holdout is small; forecast is scenarios rather than a reliable prediction interval."
+}

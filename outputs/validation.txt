@@ -1,0 +1,14 @@
+test_boundaries (test_project.TestProject.test_boundaries) ... ok
+test_cleaning (test_project.TestProject.test_cleaning) ... ok
+test_costs (test_project.TestProject.test_costs) ... ok
+test_metrics (test_project.TestProject.test_metrics) ... ok
+test_trial (test_project.TestProject.test_trial) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.900s
+
+OK
+exceptions: 0
+metrics: [('Orders', '173,726'), ('GMV', '₹97.00M'), ('AOV', '₹558.37'), ('CM / order', '₹77.13'), ('Repeat rate', '84.4%'), ('On-time', '68.9%'), ('Frequency lift', '14.85%')]
+filtered metrics: [('Orders', '29,343'), ('GMV', '₹13.94M'), ('AOV', '₹475.08'), ('CM / order', '₹-21.52'), ('Repeat rate', '85.7%'), ('On-time', '80.3%'), ('Frequency lift', '14.85%')]
+Hyderabad: [('Orders', '5,061'), ('GMV', '₹2.42M'), ('AOV', '₹478.21'), ('CM / order', '₹-52.14'), ('Repeat rate', '84.7%'), ('On-time', '80.1%'), ('Frequency lift', '10.47%')]
